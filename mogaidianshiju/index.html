@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔改电视剧_热门剧集二次创作_创意剧情重构解析</title>
+<meta name="description" content="魔改电视剧专题站，汇集热门剧集二次创作案例、创意剧情重构解析与观众评论，分享脑洞改编思路与剪辑灵感，发现不一样的追剧乐趣与创作方法。">
+<meta name="keywords" content="魔改电视剧,二次创作,剧情重构,创意改编,影视剪辑">
+<meta property="og:title" content="魔改电视剧_热门剧集二次创作_创意剧情重构解析">
+<meta property="og:description" content="魔改电视剧专题站，汇集热门剧集二次创作案例、创意剧情重构解析与观众评论，分享脑洞改编思路与剪辑灵感。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mogai-drama.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魔改电视剧",
+  "url": "https://www.mogai-drama.example/",
+  "description": "魔改电视剧专题站，汇集热门剧集二次创作案例、创意剧情重构解析与观众评论。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "魔改电视剧创作社"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3b25b8;
+  --brand-soft:#efeaff;
+  --accent:#ff5c8a;
+  --ink:#1d1b2e;
+  --ink-2:#4a4763;
+  --muted:#7a778f;
+  --line:#e3e0f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,37,184,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.5vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand-dark);letter-spacing:1px;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.2rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,92,138,.22),transparent 60%),
+    radial-gradient(900px 420px at 10% 110%,rgba(91,61,245,.22),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f2eeff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero-tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.85rem;color:var(--muted);}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+.section-head h2{margin-top:.35rem;}
+.section-head p{color:var(--muted);}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6cffa;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,27,46,.78);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{font-size:.92rem;margin-bottom:.9rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem;}
+.pill{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .8rem;font-size:.8rem;font-weight:600;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-dark);}
+.pill.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.pill.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.pill.saved{background:#ffcf3f;border-color:#ffcf3f;color:#5a3d00;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;
+}
+.search-box input{
+  border:none;outline:none;background:none;width:100%;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#a9a6bd;}
+.filter-tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.84rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split-media{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.85rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.95rem;height:.95rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step-num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin-bottom:.4rem;}
+.step p{font-size:.9rem;margin:0;}
+
+/* News list */
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:flex;flex-direction:column;gap:.4rem;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#d6cffa;transform:translateY(-3px);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.news-item h3{font-size:1.02rem;margin:0;}
+.news-item p{font-size:.9rem;margin:0;}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-size:1.2rem;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;margin:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#7b5cff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(59,37,184,.28);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.88);max-width:60ch;margin:0 auto 1.4rem;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#f0ecff;}
+
+/* Footer */
+.site-footer{background:#1d1b2e;color:#cfcbe6;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#a7a3c2;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cfcbe6;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8f8bab;text-align:center;}
+
+/* Toast and modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d1b2e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,27,46,.62);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.93rem;}
+.modal .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:var(--muted);line-height:1;
+}
+.modal form{display:grid;gap:.7rem;margin-top:.6rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.2rem;
+  box-shadow:0 10px 24px rgba(91,61,245,.4);opacity:0;visibility:hidden;transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.25rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .grid-3{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news-list{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats b{font-size:1.3rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>魔改电视剧</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">魔改作品</a></li>
+        <li><a href="#craft">重构手法</a></li>
+        <li><a href="#flow">创作流程</a></li>
+        <li><a href="#news">圈内动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">魔改电视剧 · 二次创作观察站</span>
+        <h1>魔改电视剧：给熟悉的剧集一次大胆的剧情重构</h1>
+        <p class="lead">当经典角色走向另一条时间线，当反派突然成为主角，当结局在剪辑台上被重新排序——魔改电视剧把观众的脑洞变成了可以反复观看的成片。我们梳理热门剧集的二次创作案例，拆解创意改编的叙事逻辑，也记录每一位剪辑者与写手的灵感来源。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览魔改作品</a>
+          <a class="btn btn-ghost" href="#craft">了解重构手法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b><span>收录魔改案例</span></div>
+          <div><b>42</b><span>细分改编方向</span></div>
+          <div><b>9.2</b><span>观众平均满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/mogaihero/900/700" alt="魔改电视剧剪辑台场景与剧集画面拼贴示意图" loading="eager" width="900" height="700">
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured Works</span>
+        <h2>近期值得一看的魔改电视剧作品</h2>
+        <p>以下作品围绕剧情重构、角色反转、结局改写等方向展开，每一部都在保留原剧气质的同时给出了全新的观看路径。点击标签可筛选，也可用搜索框按名称或类型快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索魔改电视剧作品名称或改编方向" aria-label="搜索魔改电视剧作品">
+        </div>
+        <div class="filter-tags" id="filterTags">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="结局改写">结局改写</button>
+          <button class="tag-btn" data-tag="角色反转">角色反转</button>
+          <button class="tag-btn" data-tag="时间线">时间线</button>
+          <button class="tag-btn" data-tag="群像重构">群像重构</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="worksGrid">
+        <article class="card" data-tag="结局改写" data-title="逆光年代 结局重排">
+          <div class="card-media">
+            <span class="card-badge">结局改写</span>
+            <img src="https://picsum.photos/seed/mogai1/700/440" alt="逆光年代结局重排的魔改电视剧剧照拼贴画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>逆光年代 · 结局重排</h3>
+            <p>保留主线的成长弧线，把原本的遗憾收束改成开放式重逢。剪辑者重新分配了最后三集的情绪重心，让离别不再堆叠，而是留出一段安静的回望。</p>
+            <div class="card-meta"><span>剧情重构 · 12 分钟</span><span>更新于 2026-11</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="128">👍 点赞 <span class="num">128</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色反转" data-title="反派请就位 视角切换">
+          <div class="card-media">
+            <span class="card-badge">角色反转</span>
+            <img src="https://picsum.photos/seed/mogai2/700/440" alt="反派请就位视角切换的魔改电视剧人物特写画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>反派请就位 · 视角切换</h3>
+            <p>把镜头交给原剧中的对立角色，用第一人称旁白重讲同一场冲突。观众第一次看到动机的来处，也让原本脸谱化的恶行多了一层可以讨论的灰度。</p>
+            <div class="card-meta"><span>角色重构 · 9 分钟</span><span>更新于 2026-11</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="96">👍 点赞 <span class="num">96</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="时间线" data-title="三条时间线 交错剪辑">
+          <div class="card-media">
+            <span class="card-badge">时间线</span>
+            <img src="https://picsum.photos/seed/mogai3/700/440" alt="三条时间线交错剪辑的魔改电视剧场景与时钟元素" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>三条时间线 · 交错剪辑</h3>
+            <p>用嵌套的闪回把校园、职场与家庭三段情节并置，让同一句台词在不同年龄重复出现。观众在反复对照中自行拼出完整的人物前史。</p>
+            <div class="card-meta"><span>结构实验 · 15 分钟</span><span>更新于 2026-10</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="152">👍 点赞 <span class="num">152</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="群像重构" data-title="六人小队 支线并叙">
+          <div class="card-media">
+            <span class="card-badge">群像重构</span>
+            <img src="https://picsum.photos/seed/mogai4/700/440" alt="六人小队支线并叙的魔改电视剧群像合影式画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>六人小队 · 支线并叙</h3>
+            <p>把原本分散的配角支线重新编成六段短章，每段不超过两分钟，最后在同一个港口收束。群像的节奏因此变得紧凑，情感也更容易被逐层放大。</p>
+            <div class="card-meta"><span>群像重构 · 11 分钟</span><span>更新于 2026-10</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="73">👍 点赞 <span class="num">73</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="结局改写" data-title="长夜归途 双结局对照">
+          <div class="card-media">
+            <span class="card-badge">结局改写</span>
+            <img src="https://picsum.photos/seed/mogai5/700/440" alt="长夜归途双结局对照的魔改电视剧夜色调画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>长夜归途 · 双结局对照</h3>
+            <p>同一组镜头剪出两版收尾，分别对应"留下"与"远行"。创作者用字幕说明两种选择的叙事代价，观众可以在评论区投票选出更打动自己的版本。</p>
+            <div class="card-meta"><span>双结局实验 · 8 分钟</span><span>更新于 2026-09</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="110">👍 点赞 <span class="num">110</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色反转" data-title="替身主理人 身份互换">
+          <div class="card-media">
+            <span class="card-badge">角色反转</span>
+            <img src="https://picsum.photos/seed/mogai6/700/440" alt="替身主理人身份互换的魔改电视剧双人镜头" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>替身主理人 · 身份互换</h3>
+            <p>让两位功能相似的角色互换身份，用同一套台词演出完全不同的意思。这种魔改电视剧式处理尤其考验剪辑的接点设计，气口一错，味道就散了。</p>
+            <div class="card-meta"><span>身份重构 · 10 分钟</span><span>更新于 2026-09</span></div>
+            <div class="card-actions">
+              <button class="pill like-btn" data-count="88">👍 点赞 <span class="num">88</span></button>
+              <button class="pill save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的魔改电视剧作品，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://picsum.photos/seed/mogaicraft/900/680" alt="魔改电视剧剧情重构手法中的分镜与剪辑时间轴示意图" loading="lazy" width="900" height="680">
+      </div>
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <span class="eyebrow">Craft &amp; Method</span>
+          <h2>魔改电视剧的四类重构手法</h2>
+          <p>魔改电视剧并非随意拼接，它需要在尊重原始影像的基础上重新建立因果、节奏与情感指向。</p>
+        </div>
+        <ul class="checklist">
+          <li><strong>因果重排：</strong>调换事件先后顺序，让原本的铺垫变成结果，观众对人物动机的理解随之翻转。</li>
+          <li><strong>视角置换：</strong>把叙事中心从主角移到配角或反派身上，同一场戏的意味会完全不同。</li>
+          <li><strong>留白补写：</strong>在剧中交代不清的时间段落里补入旁白与空镜，填补跳跃，也制造新的疑问。</li>
+          <li><strong>意象复现：</strong>把某个道具或口头禅反复置于关键节点，用重复完成主题的回环。</li>
+        </ul>
+        <p>好的魔改电视剧作品往往只改动一处关键信息，其余的镜头依然保持着原剧的呼吸感。删减与保留之间的比例，决定了观众是"看懂了"还是"出戏了"。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>一次完整魔改电视剧创作的四步流程</h2>
+        <p>从选题到成片发布，稳定的流程能让创意落地，也能减少返工。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>选题与拆解</h3>
+          <p>先通看原剧并逐集记录关键节点，找出可以被重新连接的场景。拆解阶段的笔记越细，后续剪辑越省力。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>大纲与主旨</h3>
+          <p>写下全新的故事主干，确认角色动机是否成立。此时先不碰素材，只用文字验证逻辑是否自洽。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>粗剪与配乐</h3>
+          <p>先按大纲拼出无配音版本，观察节奏长度，再逐段替换情绪强烈的配乐，让转折点落在听觉的落点上。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>配音与复盘</h3>
+          <p>补录旁白与对白，核对字幕与音画的同步，最后请三位以上观众试看，记录他们出戏的时间点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community News</span>
+        <h2>魔改电视剧圈内动态</h2>
+        <p>改编方向的流行、观众口味的变化，以及值得关注的创作事件，都在这里持续更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>开放式结局成为魔改电视剧最受欢迎的方向</h3>
+          <p>近期多部作品的观众投票显示，留有解释空间的收尾比明确团圆的版本获得更高的讨论量，创作者也更愿意把结局权交给观众。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>旁白补写进入魔改电视剧创作的主流工具包</h3>
+          <p>越来越多剪辑者在关键转场加入第一人称旁白，用以补足原剧缺失的心理活动。业内普遍认为，精炼的旁白比画面特效更能稳住叙事。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h3>配角视角的二次创作迎来一轮集中爆发</h3>
+          <p>以配角为主线的魔改电视剧在社交平台形成话题，观众乐于讨论"如果那段往事由另一个人来讲"会呈现怎样的世界观与情感逻辑。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-27">2026-10-27</time>
+          <h3>剪辑者呼吁建立更清晰的素材来源标注规范</h3>
+          <p>多位创作者在社区提出，魔改电视剧作品应在片尾标注原始素材来源与改编说明，既方便观众查证，也有助于维护二次创作生态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于魔改电视剧的常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魔改电视剧和普通影视剪辑有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>普通剪辑侧重节奏整理与亮点浓缩，原剧情走向基本不变；魔改电视剧则重新搭建因果关系，甚至改动结局和角色立场，观众看到的是一个"另一种可能"的故事版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">做魔改电视剧需要准备哪些基础工具？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一台能流畅播放高清素材的电脑、支持多轨时间线的剪辑软件、可调音量的监听耳机，以及一份清晰的文字大纲。工具不必复杂，逻辑与节奏才是决定观感的核心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断自己的改编思路是否成立？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把大纲讲给没有看过原剧的人听，如果对方能复述主要冲突与人物动机，说明结构清楚；再请原剧观众听一遍，如果他们觉得不违和，思路基本成立。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魔改电视剧的观感为什么常取决于配乐？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>画面提供信息，音乐决定情绪走向。同一段静默镜头配上钢琴与配上弦乐，观众感受到的紧张程度完全不同。因此转折处的配乐落点，是魔改电视剧最需要反复调整的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品发布后如何评价改编效果？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以观察观众的停留时间、评论中提到的关键场景，以及是否有人主动补全剧情背景。讨论度与复看率，往往比单纯的点赞数字更能反映改编是否成功。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>把你的魔改电视剧创意分享出来</h2>
+        <p>无论是一段三分钟的结局改写，还是一整季的时间线重排，我们都欢迎。提交你的作品说明，加入下一次魔改电视剧主题合集，让更多观众看到你的重构思路。</p>
+        <button class="btn btn-primary" id="openSubmit">提交作品创意</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>魔改电视剧创作社</h3>
+        <p>专注于剧集二次创作与剧情重构的观察与交流，持续整理魔改电视剧案例、剪辑手法与观众反馈，记录每一次大胆的想象如何被剪成现实。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">魔改作品</a></li>
+          <li><a href="#craft">重构手法</a></li>
+          <li><a href="#flow">创作流程</a></li>
+          <li><a href="#news">圈内动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作须知</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#craft">尊重原始素材</a></li>
+          <li><a href="#news">标注改编说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 魔改电视剧创作社 · 本站内容用于剧集二次创作交流，素材版权归原权利人所有。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提交魔改电视剧创意</h3>
+    <p>填写作品名称与改编方向，我们会在一周内回复，并邀请你的作品进入下一期主题合集。</p>
+    <form id="submitForm">
+      <input type="text" name="title" placeholder="作品名称" required>
+      <input type="text" name="direction" placeholder="改编方向，如结局改写、角色反转" required>
+      <textarea name="desc" rows="3" placeholder="用一两句话说明你的重构思路" required></textarea>
+      <button class="btn btn-primary" type="submit">发送创意</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast helper
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      num.textContent=liked?base+1:base;
+      showToast(liked?'已为这部魔改电视剧点赞':'已取消点赞');
+    });
+  });
+
+  // Save buttons
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏该作品':'已取消收藏');
+    });
+  });
+
+  // Filter + search
+  var searchInput=document.getElementById('searchInput');
+  var tagBtns=document.querySelectorAll('#filterTags .tag-btn');
+  var cards=document.querySelectorAll('#worksGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchTag=(currentTag==='all')||card.dataset.tag===currentTag;
+      var title=(card.dataset.title||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var matchQuery=(!q)||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchTag&&matchQuery;
+      card.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // FAQ accordion
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // Modal
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  var openSubmit=document.getElementById('openSubmit');
+  function closeModal(){modalMask.classList.remove('show');}
+  openSubmit.addEventListener('click',function(){modalMask.classList.add('show');});
+  modalClose.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('创意已提交，感谢你的分享');
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // Highlight active nav by section
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=mainNav.querySelectorAll('a[href^="#"]');
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id='#'+en.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')===id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
